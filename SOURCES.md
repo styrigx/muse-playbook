@@ -148,3 +148,14 @@
 - 邀请码"最多可兑 30 个码"——与"一账号终身只能兑一个"的说法直接冲突，均无官方佐证，整条不收
 - crosswalk FAQ "Muse 只在美国"——已过期（日本 2026-10-23、新加坡 10-27、墨西哥 11-05、澳大利亚 11-17 已上线）
 - note.com "ぶひ丸"——搜不到该作者与文章，归属丢弃，改引 YURI 与伊藤貴將
+
+## 2026-11-29 盯梢新增来源
+
+- https://www.damonh.com/articles/muse-001-five-workspaces/ — Muse 实战系列第 1 篇：5 个工作台、免费额度雷达、AI 视频工作流、免登录读链接、每日备份（2026-11-24）
+- https://explainx.ai/blog/meta-muse-instagram-dms-rollout-november-2026 — Muse 进 Instagram 私信 + Collections（2026-11-24，源引 TechCrunch）
+- https://www.techjuice.pk/instagram-adam-mosseri-muse-ai-tips-creators/ — Instagram 负责人 Mosseri 给创作者的建议：一次要 50 个点子再迭代（2026-11-24）
+- https://openaimaster.com/muse-ai-tips-content-creators-2026/ — 创作者用法（2026-11-19，已在 11-24 来源清单中；本次补录其中语音头脑风暴收尾一条）
+
+## 已核查并丢弃（2026-11-29 补）
+
+- https://www.youtube.com/watch?v=ESXE59AtDB4 — 《5 Hidden AI Features Nobody Is Using Yet》（2026-11-22 前后）：Spaces、实时语音+头像、Muse Mail、电话、Chrome 扩展填表五项手册里均已覆盖，本轮未新增
