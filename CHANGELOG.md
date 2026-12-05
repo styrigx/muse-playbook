@@ -1,5 +1,12 @@
 # 更新日志
 
+## 2026-12-06 — CI：节标题与出处链接检查
+
+- 新增 `.github/workflows/check.yml`，PR 与 main 推送时跑两项检查
+- headings：主题节（`## XX-NN`）内三级标题须逐字为 SPEC §2 的八个、顺序不变；完整示例标题只认「实跑于 YYYY-MM-DD」或「待实跑补充」；节编号不许重复；子条不查
+- links：查 SOURCES.md、`### 出处` 部分与「出处：」行里的链接；404 / 410 / 域名解析失败判失败，429、超时、5xx、403 反爬等判警告并重试，不挡合并
+- 订正 SOURCES.md 一条失效链接：officechai Muse Gadgets 报道，URL 末段 ai-office → ai-agent（原链接 404）
+
 ## 2026-11-29 — 盯梢新增 17 条：652 → 669
 
 - 03-编程开发 +1：让 Muse 部署 cloady 免费节点（VLESS+WS+TLS，每月 10GB 出站）
