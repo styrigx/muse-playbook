@@ -31,7 +31,7 @@
 - https://dev.to/hao_kang_82922526dfe5d934/meta-muse-in-13-real-world-tests-what-to-delegate-what-to-verify-3hlh
 - https://www.digitaltrends.com/wearables/metas-muse-charm-puts-an-ai-assistant-on-your-keychain-no-phone-required/
 - https://www.etvbharat.com/en/technology/meta-open-sources-muse-gadgets-to-let-you-build-your-own-ai-hardware-enn26100301806
-- https://officechai.com/ai/meta-open-sources-muse-gadgets-lets-developers-build-their-own-hardware-for-its-ai-office
+- https://officechai.com/ai/meta-open-sources-muse-gadgets-lets-developers-build-their-own-hardware-for-its-ai-agent/
 - https://aibase.ng/ai-tools/complete-guide-to-meta-ai-muse-image-generation/
 - https://softreviewed.com/grok-bot-vs-dots-vs-meta-muse/
 - https://www.wdcnews6.com/10-ways-people-are-using-metas-muse-ai-app/
