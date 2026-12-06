@@ -156,6 +156,36 @@
 - https://www.techjuice.pk/instagram-adam-mosseri-muse-ai-tips-creators/ — Instagram 负责人 Mosseri 给创作者的建议：一次要 50 个点子再迭代（2026-11-24）
 - https://openaimaster.com/muse-ai-tips-content-creators-2026/ — 创作者用法（2026-11-19，已在 11-24 来源清单中；本次补录其中语音头脑风暴收尾一条）
 
+## 2026-12-06 盯梢新增来源
+
+- https://aijiuce.com/1382.html — Muse 实操教程：一个人指挥多个 AI 干活——任务工厂（总管 + SQLite 账本 + 状态机、scout → ship → 对抗式审校）（2026-12-04 发布，2026-12-06 更新）
+- https://chadesheppard.com/use-cases/business-work — Muse AI for Small Business & Work：125 个网友故事（工资单、Marketplace 自动售卖、多语言卖家具、三 AI 早班表、十年图库、交通部门路况、Kimberly 跟进、电工公司后台；498 个故事 2026-11-25 汇总，未独立验证）
+- https://chadesheppard.com/use-cases/creative-media — Muse AI for Creators & Media：65 个网友故事（音乐发行 7 平台、自传/小说续写、电视播出提醒、定制提示音、已故宠物头像；同上，未独立验证）
+- https://www.agentguiden.no/en/agent/muse — Muse 实用示例汇总：隐形眼镜报销表、DMV 车辆登记续期等 2026-12 X 帖子（网友实测）
+- https://www.useofmuse.com/guides/muse-for-getting-things-done/ — 7 ways people actually used Muse：把一整天交给它（Hoops）、6000 封邮件删除等（2026-11）
+- https://openaimaster.com/muse-ai-tips-for-parents-2026/ — 7 Muse AI Tips for Parents：学校看板 Space（2026-12-03 前后）
+- https://toriaezu-ai.com/articles/036-muse-urawaza2 — Muse 本人回答的 30 选之外 7 个设定：登录确认码、Feed 逐条编辑、代发反馈、以图找商品（2026-11-23，作者自述部分未经官方确认）
+- https://aihomebuilding.com/stories/muse-memory-what-it-keeps-forget-audit-2026 — Muse Remembers Everything：删对话不等于删记忆，六类数据删除路径（2026-12-03 前后）
+- https://www.v2ex.com/t/1260781 — V2EX：facebook-mod / muse-scripts，让 Muse bot 管 Facebook 租房群，先出报告再动手（2026-11-29；仓库 https://github.com/aeroxy/facebook-mod）
+
 ## 已核查并丢弃（2026-11-29 补）
 
 - https://www.youtube.com/watch?v=ESXE59AtDB4 — 《5 Hidden AI Features Nobody Is Using Yet》（2026-11-22 前后）：Spaces、实时语音+头像、Muse Mail、电话、Chrome 扩展填表五项手册里均已覆盖，本轮未新增
+
+## 已核查并丢弃（2026-12-06 补）
+
+- https://global.bluesnyaiper.com/en/meta-muse-tips/ — Mac App 斜杠命令（/status、/compact、/clear 等）：09 已有斜杠命令条目，未新增
+- https://ainovatools.com/guides/meta-muse-tips — 16 技巧（价格追踪、IG 收藏变行程、登录凭据库等）：手册均已覆盖，未新增
+- https://muse.soai.us/ — Muse Field Guide：通用入门与技巧，手册均已覆盖，未新增
+- https://www.futurepedia.io/tool/museai — Muse.ai 用例与定价汇总（2026-11-19）：通用用例，手册均已覆盖，未新增
+- https://taskwind.ai/blog/meta-muse-instagram — Muse on Instagram（2026-12-01）：IG 私信、分享帖子问它、收藏变行程，09/05 已有实质内容；商家 DM 关键词自动回复等未验证，不收
+- https://muse.attrip.jp/en/article-64.html — 一周一个想法的创作助手（2026-11-03）：旁聊、每周复盘、任务转工单，手册已有，未新增
+- https://srmed.ai/en/story/01a1b3b8-d49e-705d-b549-bc998b813024/muse-lets-users-hide-or-schedule-spaces — Spaces 隐藏/定时出现：09「Space 放哪你定」已覆盖，未新增
+- https://www.v2ex.com/t/1255512 — QMuse CLI：QMuse 是另一款产品，不是 Meta Muse，不收
+- https://www.v2ex.com/t/1256663 — 「Muse 免费 TG 机器人领 30 亿 token」：推广 AFF 链接，疑似薅羊毛骗局，不收
+- https://digestai.news/story/security-researcher-shows-hidden-muse-setting-could-let-attackers-turn — Wardle 隐藏设置安全漏洞：安全新闻，不是技巧，不收
+- https://www.youtube.com/watch?v=vaMAG3p5zb0 — 《Meta's Muse AI Is Not a Chatbot Anymore》（2026-12-01）：Wonder / Muse Mail / Home Link 功能介绍，已有内容，无新技巧
+- chadesheppard 其余：crypto 钱包开 24/7 直播（涉真钱、未验证，不收）、5AM 每日播客（04 通勤播客 + 02 简报已覆盖）、eBay 拍照上架（06 已有）、求职 80%（泛化说法）、竞争对手晨报（07 商业调研已有）、Airtable  leads 挖掘（07 已有类似）
+- agentguiden 其余：搬家公司报价（06 已有）、电视特价（比价已覆盖）、牙科保险电话（06 已有）
+- useofmuse 其余：首日删 6000 封促销邮件（06 审计删除已覆盖）、各类简报（02 已覆盖）
+- toriaezu 其余：记忆 ZIP 导入（09「从别的助手导入」已覆盖）、浏览器交接（09 登录墙交接已覆盖）、目标两层（09 目标嵌套已覆盖）、页面自动更新（09 Space 自动更新已覆盖）、Mac 全局语音输入（作者自己未验证，不收）
