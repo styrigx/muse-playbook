@@ -18,7 +18,7 @@
 - https://www.aiagentslibrary.com/blog/meta-muse-ai/
 - https://www.qwe.edu.pl/tutorial/how-to-use-muse-meta-personal-ai-agent/
 - https://sidsaladi.substack.com/p/meta-muse-use-cases-50-real-ways
-- https://digbly.com/en/post/i-scoured-reddit-for-muse-ai-use-cases-10-that-will-actually-save-yo
+- digbly.com「I scoured Reddit for Muse AI use cases」一帖（域名已失效，2026-12-13 links 检查报解析失败，移除链接保留记录）
 - https://www.explainx.ai/blog/meta-muse-github-integration-prs-issues-2026
 - https://preuve.ai/blog/meta-muse-review
 - https://www.mbi-deepdives.com/muse/
