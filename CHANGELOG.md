@@ -18,6 +18,8 @@
 
 - 10-进阶玩法 +3：专用二手 Mac、Home Assistant 连接器 + Tailscale、muse-skill-scout 先验真再装技能
 
+- 订正 SOURCES.md 一条失效链接：digbly.com Reddit 用例帖域名解析失败，移除链接保留记录
+
 - 来源：jxxy.net（2026-12-09）、gretatsai.com Threads 用法（2026-12-10）、vista.tw 台湾指南（2026-12-10）、udn 隐私 6 开关（2026-12-11）、geeky-gadgets Charm 快捷键（2026-12-10）、jameslayne.ai 进阶 5 玩法（2026-12-11）、cybercorsairs 转 Reddit 日记系统、HUANG-J-J/muse-skill-scout（2026-12-10）
 
 ## 2026-12-06 — 盯梢新增 26 条：669 → 695
