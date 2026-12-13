@@ -18,7 +18,7 @@
 - https://www.aiagentslibrary.com/blog/meta-muse-ai/
 - https://www.qwe.edu.pl/tutorial/how-to-use-muse-meta-personal-ai-agent/
 - https://sidsaladi.substack.com/p/meta-muse-use-cases-50-real-ways
-- https://digbly.com/en/post/i-scoured-reddit-for-muse-ai-use-cases-10-that-will-actually-save-yo
+- digbly.com「I scoured Reddit for Muse AI use cases」一帖（域名已失效，2026-12-13 links 检查报解析失败，移除链接保留记录）
 - https://www.explainx.ai/blog/meta-muse-github-integration-prs-issues-2026
 - https://preuve.ai/blog/meta-muse-review
 - https://www.mbi-deepdives.com/muse/
@@ -189,3 +189,35 @@
 - agentguiden 其余：搬家公司报价（06 已有）、电视特价（比价已覆盖）、牙科保险电话（06 已有）
 - useofmuse 其余：首日删 6000 封促销邮件（06 审计删除已覆盖）、各类简报（02 已覆盖）
 - toriaezu 其余：记忆 ZIP 导入（09「从别的助手导入」已覆盖）、浏览器交接（09 登录墙交接已覆盖）、目标两层（09 目标嵌套已覆盖）、页面自动更新（09 Space 自动更新已覆盖）、Mac 全局语音输入（作者自己未验证，不收）
+
+## 2026-12-13 盯梢新增来源
+
+- https://www.jxxy.net/ai/articles/LiEvancool-2129620748671344759/ — Meta Muse 别当搜索框用：开箱破冰访谈硬刹车、UGC 短片硬规矩（2026-12-09，含 Matheus Celtic 2026-12-04 免费档实测转述）
+
+- https://gretatsai.com/muse-tips/ — Muse 怎麼用？7 種 Threads 爆紅用法：让错误浮现、商案追踪、仿冒巡检、内容复盘从最差帖开始、双人投票取交集（2026-12-10 更新）
+
+- https://www.vista.tw/blog/meta-muse-ai-agent-taiwan-guide — Muse 開放臺灣上手教學：台湾本地购物/旅行/订位伙伴与台湾版限制（2026-12-10）
+
+- https://tech.udn.com/tech/amp/story/123155/9934145 — Muse 隱私設定 6 開關：浏览器四项权限、健康数据对话抹除（2026-12-11）
+
+- https://www.geeky-gadgets.com/meta-muse-charm-tips-shortcuts-bluetooth-notes/ — Muse Charm 快捷键：双击相机、单击打断、翻面暂停 Notes、蓝牙音频（2026-12-10）
+
+- https://www.jameslayne.ai/blog/meta-muse-can-do-way-more-than-you-think-5-advanced-tips-mznovnlp-ky/ — 5 个进阶玩法：专用二手 Mac、Tailscale、Home Assistant 连接器、Home Link、Muse 编排 Claude Code（2026-12-11）
+
+- https://cybercorsairs.com/your-ai-keeps-a-diary-now/ — Reddit u/Hope77797 自我改进系统：日记、改主意报权重、高风险红队、双召唤模式（2026-12-13 前后）
+
+- https://github.com/HUANG-J-J/muse-skill-scout — muse-skill-scout：上 X 找被夸的技能仓库、验真并标红旗（2026-12-10 建仓）
+
+## 已核查并丢弃（2026-12-13 补）
+
+- https://app.storm.mg/article/11189723 — 台湾上线与隐藏功能综述（2026-12-10）：Soul/记忆/Feed/Ideas/Goals 手册均已覆盖，未新增
+
+- https://tundeexplains.substack.com/p/your-ai-assistant-does-more-than — 17 步上手设置（2026-12-10 前后）：关训练、权限、导入记忆、旁聊等均已覆盖，未新增
+
+- https://www.youtube.com/watch?v=0XzMjMcYgvg — Matheus Celtic 9 个隐藏功能（2026-12-10 前后）：工具栏命令、全局规则、教技能、头像面板等均已覆盖，未新增
+
+- https://www.useofmuse.com/guides/muse-for-recurring-tasks/ 与 https://www.useofmuse.com/guides/muse-personal-assistant/ — 循环任务/个人助理 7 用例（2026-11）：简报、收件箱分流、数据经纪人 opt-out 等手册已有实质内容，未新增
+
+- https://www.futurepedia.io/tool/muse — 用例与定价汇总（2026-12-08 更新）：通用用例，未新增
+
+- Muse Ember 1.1 相关报道（2026-12-07 发布）：开发者模型新闻，非消费版 Muse 技巧，不收
