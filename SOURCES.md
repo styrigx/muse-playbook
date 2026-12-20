@@ -221,3 +221,25 @@
 - https://www.futurepedia.io/tool/muse — 用例与定价汇总（2026-12-08 更新）：通用用例，未新增
 
 - Muse Ember 1.1 相关报道（2026-12-07 发布）：开发者模型新闻，非消费版 Muse 技巧，不收
+
+## 2026-12-20 盯梢新增来源
+
+- https://www.xxvok.com/2026/12/19/leaf_sanren-2134113767479009771/ — Muse 全玩法实测（@leaf_sanren 长文转载，2026-12-19）：去重看板、酒店差评雷点、Agent-Reach、蓝点改图、双人互怼播客、房贷活公式、导入记忆清敏感、记忆冷热瘦身、防降智状态提示、复活包、购物车试社区码
+- https://robertluwang.github.io/artark-ai/posts/2026-12-19-audited-six-muse-skills-installed-three/ — 审计六个 Muse 技能装三个（2026-12-19）：muse-xkit 免 cookie 读 X、技能审计钉 commit、目录只当索引、视频六段提示词抽帧
+- https://www.digit.in/features/general/meta-muse-use-cases-i-tested-to-simplify-everyday-life-in-india.html/amp/ — 印度实测 10 用例（2026-12-18）：退订分组复查、Spotify 最少听数据导出、练习视频纠动作、体检套餐比价、二手验货清单
+- https://vocus.cc/article/6b2612e8fd8978000184aa7d — Meta Muse 用法 60 选中文版（原作ゆのん 2026-12-14，中文版 2026-12-19）：粉丝跌阈值通知
+- https://dev.to/bishal_paul_ai/one-giant-chat-is-where-your-agent-work-goes-to-die-10c2 — One Giant Chat Is Where Your Agent Work Goes to Die（2026-12-14）：五段交办、五分钟验收
+- https://www.youtube.com/watch?v=WAYWcM8Ra-0 — 韩国 9 个隐藏功能实测视频（2026-12-16）：数字不二次四舍五入
+- https://musewins.dev/meta-muse-use-cases/ — MuseWins 534 真实案例库（2026-12-16 更新，数据至 2026-12-14）：案例库胜例偏差
+- https://tech.udn.com/tech/story/123155/9942759 — Meta 官方 5 招隐私设定（2026-12-16）：免绑邮箱日历先行、问存取范围
+- https://www.allthingsmuse.com/articles/where-is-muse-available — Muse 可用国家与上线日期（2026-12 中旬更新）：Windows 版、印度/以色列上线
+
+## 已核查并丢弃（2026-12-20 补）
+
+- https://technologer.net/12-ways-to-use-metas-muse-ai-app-from-slashing-bills-to-building-your-own-apps/ — 12 种用法汇总（2026-12-17 前后）：谈账单、订阅审计、找遗忘的钱、收藏变食谱等手册均已覆盖，未新增
+- https://edge.v2ex.com/t/1265002 — V2EX 用了快一个月感受（2026-12-15，推广帖附邀请码）：邮箱汇总、Cloudflare/GitHub 查询、自建 V2EX 连接器读通知，自定义连接器手册已有，未新增
+- https://offmedian.com/guides/automate-x-research-meta-muse-bot — OffMedian X 趋势自动化（2026-12-14）：厂商自推 API 接入，非中立技巧，不收
+- https://www.techailabs.com/insights/meta-ai-app-launch-workflow-changes — 商家侧工作流改造（2026-12 初）：面向卖家而非 Muse 用户技巧，不收
+- https://reapi.ai/resources/muse-video-2-prompting-image-audio-3d-previs-guide — Muse Video 2 开发者 API 提示词指南（2026-12-18）：开发者模型向，非消费版技巧，不收
+- 60 选其余（衣服美甲管理表、亲子活动收集、集点任务等）：仅有一句名目、无实测细节，质量不够，未新增
+- 印度定价两源冲突（allthingsmuse ₹1,799/₹8,999 与 digit ₹1,999/₹10,900）：未写入条目
