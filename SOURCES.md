@@ -40,7 +40,7 @@
 - https://blog.zonaforte.com/en/12821/meta-muse-asistente-de-ia-para-optimizar-tu-rutina-diaria/
 - https://blog.zonaforte.com/en/12817/organiza-tu-rutina-con-ia-asistente-personal-meta-muse/
 - https://blog.zonaforte.com/en/12801/meta-muse-asistente-virtual-inteligente-para-gestionar-tus-tareas-diarias/
-- https://omidsaffari.com/blog/how-to-use-muse-for-small-business-2026-launch
+- omidsaffari.com Muse 小商家用法（原链接 2026-12-27 检查已 404，移除链接保留记录）
 - https://agentusecases.ai/agents/meta-muse — 用例聚合（56 条，2026-10-24 更新）
 - https://www.jaykranda.com/blog/2026/10/11/20-things-my-ai-agents-do-so-i-dont-have-to — Jay Kranda 20 个 agent 实战
 - https://www.socialmediatoday.com/news/meta-outlines-muse-ai-use-cases-for-businesses/833308/ — Meta 小商家用法（2026-10-18）
