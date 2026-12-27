@@ -9,6 +9,7 @@
 - 07-搜索调研 +1：盯盘频率别拉满
 - 09-隐藏功能 +6：Muse Network 连接与分享规则、对方 Muse 的话是外部内容、Shared Spaces、Interests 连接器、语音交代核对与 Gmail 连接器上限
 - 10-进阶玩法 +3：muse-self-guide 13 步、旁聊三行范围锁、五级放权阶梯
+- 订正 SOURCES.md 一条失效链接：omidsaffari.com 小商家用法已 404，移除链接保留记录
 - 来源：muse-relay Muse Network 首周（2026-12-25）、note.com 12 月更新汇总（2026-12-26）、ai-kidou 指示出し 5 コツ（2026-12-25）、gabiche 7 用法（2026-12-20）、mentornet 21 Things（2026-12-25 更新）、szwnba 教程（2026-12-24）、inspirationworld 硬核手册（2026-12-19）与 muse-self-guide（2026-12-24）、shepardconsulting Interests（2026-12-24）、Danielfiden 旁聊范围锁（2026-12-25）
 
 ## 2026-12-20 — 盯梢新增 26 条：715 → 741
