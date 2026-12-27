@@ -40,7 +40,7 @@
 - https://blog.zonaforte.com/en/12821/meta-muse-asistente-de-ia-para-optimizar-tu-rutina-diaria/
 - https://blog.zonaforte.com/en/12817/organiza-tu-rutina-con-ia-asistente-personal-meta-muse/
 - https://blog.zonaforte.com/en/12801/meta-muse-asistente-virtual-inteligente-para-gestionar-tus-tareas-diarias/
-- https://omidsaffari.com/blog/how-to-use-muse-for-small-business-2026-launch
+- omidsaffari.com Muse 小商家用法（原链接 2026-12-27 检查已 404，移除链接保留记录）
 - https://agentusecases.ai/agents/meta-muse — 用例聚合（56 条，2026-10-24 更新）
 - https://www.jaykranda.com/blog/2026/10/11/20-things-my-ai-agents-do-so-i-dont-have-to — Jay Kranda 20 个 agent 实战
 - https://www.socialmediatoday.com/news/meta-outlines-muse-ai-use-cases-for-businesses/833308/ — Meta 小商家用法（2026-10-18）
@@ -243,3 +243,24 @@
 - https://reapi.ai/resources/muse-video-2-prompting-image-audio-3d-previs-guide — Muse Video 2 开发者 API 提示词指南（2026-12-18）：开发者模型向，非消费版技巧，不收
 - 60 选其余（衣服美甲管理表、亲子活动收集、集点任务等）：仅有一句名目、无实测细节，质量不够，未新增
 - 印度定价两源冲突（allthingsmuse ₹1,799/₹8,999 与 digit ₹1,999/₹10,900）：未写入条目
+
+## 2026-12-27 盯梢新增来源
+
+- https://muse-relay.acikacik.workers.dev/en/blog/muse-network-first-week/ — Muse Network 首周与分享规则安全设法（2026-12-25）：Network 连接、分享规则、对方话术是外部内容、Shared Spaces
+- https://note.com/proper_falcon553/n/n71ee92baad0b — Muse 12 月更新汇总（2026-12-26）：煤炉 Mercari 連携、语音交代没真跑、Gmail 连接器上限、Interests 争议
+- https://ai-kidou.jp/muse-prompt-shijidashi-5/ — いまにゅ指示出し 5 コツ转述（2026-12-25，视频 2026-12-24）：数量暴力、词语发明、200 分、换轴反馈
+- https://www.gabiche.com/blog/meta-muse-ai-agent/ — 7 ways I use Muse（2026-12-20 前后）：法国罚单、商案守门员、旧视频观看时长、节日指挥中心
+- https://www.mentornet.com/21-things-meta-muse-can-do/ — 21 Things Meta Muse Can Do（2026-12-19 发、12-25 更新，转 Maitis 视频）：广告账户 1,742 美元漏钱审计、五级放权阶梯
+- https://github.com/szwnba/affweb/issues/887 — Muse 深度用两个月教程（2026-12-24）：小红书图文 Skill 卡片规范
+- https://inspirationworld.ai/zh-cn/academy/geekcatx-muse-power-user-guide — 硬核玩法全手册（2026-12-19）：盯盘频率别拉满；其余 SOUL/比价/晨间战情室/订阅审计手册均已覆盖
+- https://inspirationworld.ai/en/skills/muse-self-guide — Muse Self Guide 技能页（2026-12-24 收录）：13 步多旁聊体系
+- https://www.shepardconsulting.ai/blog/is-meta-muse-safe — Muse 安全与 Interests（2026-12-24）：Interests 默认连接与断开方法
+- https://medium.com/@danielfiden1/your-meta-muse-memory-is-broken-use-side-chats-f22051e77b9d — 旁聊隔离与三行范围锁（2026-12-25，含付费 PDF 推销，只取范围锁一条）
+
+## 已核查并丢弃（2026-12-27 补）
+
+- https://sysosx.pages.dev/blogs/muse-use-cases-data-guide/ — MuseWins 534 案例再汇总（2026-12-26）：案例库上轮已入库，无新条目
+- https://medium.com/@danielfiden1/complete-list-of-meta-muse-prompts-that-actually-save-5-hours-a-week-0df2d896688d — 20 条提示词清单（2026-12-23 前后）：订阅审计、晨报、比价盯盘等均已覆盖，审批门与手册已有条目重复
+- https://practicaldev-herokuapp-com.freetls.fastly.net/bishal_paul_ai/non-coders-dont-fail-at-ai-they-fail-at-saying-what-done-looks-like-2c94 — 五段交办与审批分级（2026-12-21 前后）：五段交办上轮已入库，审批分级与五级放权阶梯合并取 mentornet 版
+- https://www.agskills.dev/Fandhe-AI/agent-cli-skills/meta-muse-code — Muse Code workflow 技能（2026-12-15）：开发者模型向，非消费版技巧，不收
+- gabiche 其余：个人造型师（作者未亲自测）、ESP32 桌面宠物（09 Gadgets 已覆盖）；mentornet 其余：冰箱一周菜单、礼物过敏核查等手册已有实质内容
